@@ -1,3 +1,14 @@
+"""
+@title        Excel splitter
+@version      0.1.0
+@author       La Gia Huy
+@since        2026-04-06
+@updated      2026-04-06
+@engine       Python 3
+@target       Windows; openpyxl, Tkinter
+@about        Splits every .xlsx in a chosen folder into three files (<name>_part1..3.xlsx), each with the header row.
+"""
+
 import os
 import sys
 from openpyxl import load_workbook, Workbook

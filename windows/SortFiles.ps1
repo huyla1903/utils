@@ -1,4 +1,13 @@
 <#
+    @title        Sort Files
+    @version      0.1.0
+    @author       La Gia Huy
+    @since        2026-10-29
+    @updated      2026-10-29
+    @engine       Windows PowerShell 5.1
+    @target       Windows
+    @about        Moves files into subfolders named after their extension; image sequences get their own subfolder.
+
     SortFiles.ps1
     Copy SortFiles.bat into any folder and double-click it - it runs this script on that folder.
     (Running this .ps1 directly sorts the folder it sits in.)

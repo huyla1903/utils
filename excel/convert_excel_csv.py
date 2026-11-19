@@ -1,3 +1,14 @@
+"""
+@title        Excel / CSV converter
+@version      0.1.0
+@author       La Gia Huy
+@since        2026-10-28
+@updated      2026-10-28
+@engine       Python 3
+@target       Windows; pandas, openpyxl
+@about        Converts Excel files to CSV and CSV files to .xlsx, keeping every cell as text.
+"""
+
 import os
 import sys
 import pandas as pd

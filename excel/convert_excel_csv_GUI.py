@@ -1,3 +1,14 @@
+"""
+@title        Excel / CSV converter (GUI)
+@version      0.1.0
+@author       La Gia Huy
+@since        2026-10-28
+@updated      2026-10-28
+@engine       Python 3
+@target       Windows; pandas, openpyxl, Tkinter
+@about        Opens a file dialog and converts the picked .xlsx/.xls to CSV, or .csv to .xlsx.
+"""
+
 import os
 import tkinter as tk
 from tkinter import filedialog, messagebox

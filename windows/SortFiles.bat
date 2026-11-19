@@ -1,3 +1,12 @@
+@rem @title        Sort Files (launcher)
+@rem @version      0.1.0
+@rem @author       La Gia Huy
+@rem @since        2026-11-06
+@rem @updated      2026-11-06
+@rem @engine       Windows batch (cmd.exe)
+@rem @target       Windows
+@rem @about        Copy into any folder and double-click: runs SortFiles.ps1 on that folder.
+@rem
 @echo off
 rem Copy this .bat into any folder and double-click it to sort that folder.
 rem It always runs the script from the fixed location below.
